@@ -1,0 +1,3 @@
+# Installers are attached to GitHub Releases, not committed (GitHub rejects files over 100 MB).
+upload/
+*.exe
