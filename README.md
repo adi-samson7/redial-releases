@@ -1,15 +1,12 @@
 <div align="center">
 
-# Redial
+<img src="images/banner.png" alt="Redial, a radial launcher for Windows. Your apps, websites and everyday tools, all on one wheel." width="100%">
 
-**A radial launcher for Windows.**<br>
-Your apps, websites and everyday tools, all on one wheel.
+<br><br>
 
 <a href="https://apps.microsoft.com/detail/9P579TWLSHSL">
   <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get Redial from the Microsoft Store" width="200">
 </a>
-
-<img src="images/wheel-apps.png" alt="The Redial wheel with app shortcuts around it" width="480">
 
 </div>
 
