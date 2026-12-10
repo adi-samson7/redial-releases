@@ -17,6 +17,20 @@
 - **Handle files:** convert, merge and compress them, or copy text from a picture
 - **Stay private:** no account, no ads, no analytics, and your files never leave your PC
 
+## Screenshots
+
+<p align="center">
+  <a href="images/01-wheel.png"><img src="images/01-wheel.png" alt="Your shortcuts appear in a wheel" width="49%"></a>
+  <a href="images/02-workspaces.png"><img src="images/02-workspaces.png" alt="Separate workspaces for work, study and play" width="49%"></a>
+  <a href="images/08-utilities.png"><img src="images/08-utilities.png" alt="Volume, brightness, Wi-Fi and more on the wheel" width="49%"></a>
+  <a href="images/09-file-tools.png"><img src="images/09-file-tools.png" alt="Convert the files you have selected, on your PC" width="49%"></a>
+  <a href="images/03-projects.png"><img src="images/03-projects.png" alt="Jump straight into a recent code project" width="49%"></a>
+  <a href="images/04-shortcuts.png"><img src="images/04-shortcuts.png" alt="Organise apps, folders, websites and groups" width="49%"></a>
+  <a href="images/05-activation.png"><img src="images/05-activation.png" alt="Open the wheel with the keyboard or a mouse button" width="49%"></a>
+  <a href="images/06-appearance.png"><img src="images/06-appearance.png" alt="Adjust the wheel's size, spacing and colour" width="49%"></a>
+  <a href="images/07-fullscreen.png"><img src="images/07-fullscreen.png" alt="Fullscreen protection for games and video" width="49%"></a>
+</p>
+
 ## Quick start
 
 1. Install Redial from the [Microsoft Store](https://apps.microsoft.com/detail/9P579TWLSHSL).
