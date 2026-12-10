@@ -10,9 +10,10 @@ arranged in workspaces.
 
 ## Get it
 
-Redial is coming to the Microsoft Store as **Redial - App Launcher**. The Store
-keeps it up to date. It needs Windows 10 (version 2004 or later) or Windows 11,
-64-bit.
+**[Get Redial - App Launcher from the Microsoft Store](https://apps.microsoft.com/detail/9P579TWLSHSL)**
+
+The Store keeps it up to date. It needs Windows 10 (version 2004 or later) or
+Windows 11, 64-bit.
 
 ## Privacy
 
