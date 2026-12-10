@@ -1,7 +1,7 @@
 # Redial privacy policy
 
 **Redial - App Launcher** (called "Redial" below) is made by Navio Byte.
-Last updated: 8 December 2026.
+Last updated: 11 December 2026.
 
 ## In short
 
@@ -27,10 +27,19 @@ All of this is used on your computer and is not sent anywhere.
   not record what you type.
 - **Installed applications and their icons**, so you can add them as shortcuts.
 - **Open windows** (their titles and which program they belong to), to bring an
-  application to the front and to stay out of the way of games and fullscreen
-  video.
+  application to the front, to stay out of the way of games and fullscreen
+  video, and to list them if you add the "Current apps" utility.
 - **Recent projects of code editors**, read from the editor's own files, only
   for a shortcut where you switch on "Show recent projects".
+- **Volume, brightness, night light, Wi-Fi and Bluetooth**, only if you add
+  those utilities, to show their current state and change it when you ask.
+- **Files you select, only if you add the file tools.** When the wheel opens,
+  Redial reads which files are selected in File Explorer or on the desktop, to
+  list them on the wheel. It opens a file only when you choose a tool for it,
+  saves the result next to the original, and deletes its temporary working
+  copies. Converting files and reading text from pictures happen on your
+  computer, using Windows (and Microsoft Office for Office files). "Copy text
+  from picture" puts the text on your clipboard.
 
 ## When Redial uses the internet
 
