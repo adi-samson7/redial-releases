@@ -1,6 +1,6 @@
 # Redial privacy policy
 
-**Redial - App Launcher** (called "Redial" below) is made by Navio Byte.
+**Redial - App Launcher & Radial Menu** (called "Redial" below) is made by Navio Byte.
 Last updated: 11 December 2026.
 
 ## In short
@@ -43,10 +43,14 @@ All of this is used on your computer and is not sent anywhere.
 
 ## When Redial uses the internet
 
-Only for websites you add as shortcuts. Redial asks that website for its page
-title and icon: when you add it, and later if it has no saved icon for it. As
-with any visit, the website can see your IP address. Redial sends no cookies
-and no information about you, and uses no third-party icon service.
+Only for these two things:
+
+- **Websites you add as shortcuts.** Redial asks that website for its page
+  title and icon: when you add it, and later if it has no saved icon for it. As
+  with any visit, the website can see your IP address. Redial sends no cookies
+  and no information about you, and uses no third-party icon service.
+- **Checking for updates (Microsoft Store version).** From time to time Redial
+  asks Windows whether the Microsoft Store has a newer version.
 
 When you open a shortcut, the website or application you open handles your
 information under its own privacy policy.
